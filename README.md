@@ -1,30 +1,31 @@
-# Simple Notes App for TWS Community
-This is a simple notes app built with React and Django.
+Simple Notes App for TWS Community
 
-## Requirements
-1. Python 3.9
-2. Node.js
-3. React
+A simple and user-friendly notes application built using React and Django, containerized with Docker, and deployable with Nginx as a reverse proxy.
 
-## Installation
-1. Clone the repository
-```
-https://github.com/Rishikesh5577/django-notes-app.git
-```
+Requirements
 
-2. Build the app
-```
+Python 3.9
+
+Node.js
+
+React
+
+Installation
+1. Clone the Repository
+git clone https://github.com/Rishikesh5577/django-notes-app.git
+cd django-notes-app
+
+2. Build the Docker Image
 docker build -t notes-app .
-```
 
-3. Run the app
-```
+3. Run the Docker Container
 docker run -d -p 8000:8000 notes-app:latest
-```
 
-## Nginx
+Nginx Setup (Reverse Proxy)
+Install Nginx
+sudo apt-get update
+sudo apt-get install nginx
 
-Install Nginx reverse proxy to make this application available
-
-`sudo apt-get update`
-`sudo apt install nginx`
+Start and Enable Nginx
+sudo systemctl start nginx
+sudo systemctl enable nginx
